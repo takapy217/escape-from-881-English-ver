@@ -1,0 +1,550 @@
+{
+  "intro_text": "You are a patrol officer of the New Galactic Federation.\nWhat was supposed to be a quiet mission will once again drag you into an unexpected incident…",
+  "chapters": {
+    "1": {
+      "image": {"type": "video","file": "1.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+      "text": "While patrolling in your Galactic Police craft, you receive an SOS signal from an unknown planet.\nThe source is “Planet 881.” You set a course to investigate.",
+      "choices": [
+        {
+          "text": "▶Next",
+          "correct": true,
+          "result": {
+            "result_image": {"type": "video","file": "1-2.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+            "text": "After exiting warp, you arrive at Planet 881.\nThe surface is shrouded in thick fog, making it impossible to see clearly.",
+            "lp": 0,
+            "next": "2"
+          }
+        }
+      ]
+    },
+    "2": {
+      "image": {"type": "video","file": "2.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+        "text": "You carefully land. The computer scans the environment:\n“Atmosphere components: harmless to humans. Breathable.”",
+        "choices": [
+          {
+            "text": "Remove helmet and explore",
+            "correct": true,
+            "result": {
+              "result_image": "2-2.png",
+              "text": "The fog is deep, but there doesn’t seem to be any immediate danger.",
+              "lp": 0,
+              "next": "3"
+
+            }
+          }
+        ]
+      },
+      "3": {
+        "image": {"type": "video","file": "3-1.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+        "text": "As you proceed through the dense fog, a beautiful forest comes into view.\nIt looks like a truly splendid planet.",
+        "choices": [
+          {
+            "text": "▶Next",
+            "correct": true,
+            "result": {
+              "result_image":{"type": "video","file": "4-1.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+              "text": "Humanoid-like, friendly residents stand before you, smiling as they welcome you.",
+              "lp": 0,
+              "next": "4"
+            }
+          }
+        ]
+      },
+      "4": {
+        "image": "4-2.png",
+        "text": "Although their words are not fully translatable, their gestures and expressions clearly show hospitality.",
+        "choices": [
+          {
+            "text": "Asking about the SOS:",
+            "correct": true,
+            "result": {
+              "result_image": "4-2.png",
+              "text": "Resident: “SOS? That might be the name of a joyful song.”\nOnly irrelevant answers come back.",
+              "lp": 0,
+              "next": "5"
+            }
+          },
+          {
+            "text": "Accepting food:",
+            "correct": false,
+            "result": {
+              "result_image": "4-3.png",
+              "text": "The dishes look lavish, but taste oddly bland.",
+              "lp": 0,
+              "next": "5"
+            }
+          },
+          {
+            "text": "Observing them:",
+            "correct": false,
+            "result": {
+              "result_image": "4-2.png",
+              "text": "You notice the residents’ smiles never change. Something feels unnatural.",
+              "lp": 0,
+              "next": "5"
+            }
+          }
+        ]
+      },
+      "5": {
+        "image": "4-2.png",
+        "text": "You attempt to report the situation to HQ, but the signal is completely jammed.\nIt seems some kind of interference is present.",
+        "choices": [
+          {
+            "text": "▶Next",
+            "correct": true,
+            "result": {
+              "result_image":"4-2.png",
+              "text": "“Something’s not right…” Your instincts warn you.",
+              "lp": 0,
+              "next": "6"
+
+            }
+          }
+        ]
+      },
+      "6": {
+        "image": "4-2.png",
+        "text": "With doubt still lingering, you decide to investigate further.",
+        "choices": [
+          {
+            "text": "Scanning the environment:",
+            "correct": false,
+            "result": {
+              "result_image": "4-2.png",
+              "text": "The numbers look normal, but static is mixed in.",
+              "lp": 0,
+              "next": "6"
+            }
+          },
+          {
+            "text": "Asking the residents again:",
+            "correct": false,
+            "result": {
+              "result_image": "4-2.png",
+              "text": "Resident: “SOS? That might be the name of a joyful song.”\nThe same irrelevant reply.",
+              "lp": 0,
+              "next": "6"
+            }
+          },
+          {
+            "text": "Putting on your helmet:",
+            "correct": true,
+            "result": {
+              "result_image":  "6-2.png",
+              "text": "The system detects “Unknown gas.”\nExternal intake is shut off, switching to the suit’s independent breathing system.",
+              "lp": 0,
+              "next": "7"
+            }
+          }
+        ]
+      },
+      "7": {
+        "image": {"type": "video","file": "7-1.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+        "text": "In that instant, the beautiful forest and residents crumble away—\nreplaced by a ruined, ominous forest.",
+        "choices": [
+          {
+            "text": "▶Next",
+            "correct": true,
+            "result": {
+              "result_image": "7-2.png",
+              "text": "You see traces of a once-great civilization, now overrun by massive carnivorous plants.",
+              "lp": 0,
+              "next": "8"
+
+            }
+          }
+        ]
+      },
+    "8": {
+        "image": {"type": "video","file": "8-1.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+        "text": "Those lured by hallucinations—explorers and humanoids alike—\nhave had their life force drained, leaving only empty husks scattered about.",
+        "choices": [
+          {
+            "text": "▶Next",
+            "correct": true,
+            "result": {
+              "result_image": {"type": "video","file": "8-2.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+              "text": "You realize: spores mixed in the air distorted the senses and induced hallucinations.\nNow that you’ve seen the truth, staying here is too dangerous. Escape is the only option.\nYou must return to your patrol craft and escape within 70 minutes, before your breathing system runs out.",
+              "lp": 0,
+              "next": "9"
+
+            }
+          }
+        ]
+      },
+
+      "9": {
+        "image": {"type": "video","file": "9-1.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+        "text": "You can only rely on your own eyes and legs.\nTime is running out—\nThe ship should be in this direction.\nResolute, you step into the labyrinthine forest.",
+        "choices": [
+          {
+            "text": "▶Next",
+            "correct": true,
+            "result": {
+              "result_image": "FL.png",
+              "text": "Directive: Escape from Planet 881 within 70 minutes.\nTime will be displayed as “Time.” Each action reduces it.\nIf it reaches zero, it’s game over.",
+              "lp": 0,
+              "next": "10"
+
+            }
+          }
+        ]
+      },
+      "10": {
+        "image": "FL.png",
+        "text": "The dark ruined forest stretches ahead.\nThe right path is blocked by collapsed ruins and tangled roots.",
+        "choices": [
+          {
+            "text": "Forward",
+            "correct": true,
+            "result": {
+              "result_image": "S.png",
+              "text": "Dead end… You are forced to turn back.",
+              "lp": -5,
+              "next": "10"
+            }
+          },
+          {
+            "text": "Left",
+            "correct": true,
+            "result": {
+              "result_image": "F.png",
+              "text": "The path continues forward. You proceed cautiously.",
+              "lp": -5,
+              "next": "11"
+            }
+          },
+          {
+            "text": "Rest",
+            "correct": false,
+            "result": {
+              "result_image": "FL.png",
+              "text": "There’s no time to rest now.",
+              "lp": -5,
+              "next": "10"
+
+            }
+          }
+        ]
+      },
+      "11": {
+        "image": {"type": "video","file": "11-2.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+        "text": "A carnivorous creature suddenly appears, blocking your path.",
+        "choices": [
+          {
+            "text": "Fighting with a laser:",
+            "correct": false,
+            "result": {
+              "result_image": "11.png",
+              "text": "No damage at all.",
+              "lp": -5,
+              "next": "11"
+            }
+          },
+          {
+            "text": "Slipping past:",
+            "correct": true,
+            "result": {
+              "result_image": {"type": "video","file": "11-1.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+              "text": "You take advantage of its sluggish movement and slip by.",
+              "lp": -5,
+              "next": "12"
+            }
+          },
+          {
+            "text": "Hiding:",
+            "correct": false,
+            "result": {
+              "result_image": "11.png",
+              "text": "It shows no sign of leaving.",
+              "lp": -5,
+              "next": "11"
+            }
+          }
+        ]
+      },
+      "12": {
+        "image": "FR.png",
+        "text": "You manage to get through. The maze continues…",
+        "choices": [
+          {
+            "text": "Forward",
+            "correct": false,
+            "result": {
+              "result_image": "S.png",
+              "text": "行き止まりだ……仕方なく、先ほどの分岐点へ引き返す。",
+              "lp": -5,
+              "next": "11"
+            }
+          },
+          {
+            "text": "Right",
+            "correct": true,
+            "result": {
+              "result_image": "F.png",
+              "text": "道は前方へと続いている。あなたは慎重に奥へと足を進めた。",
+              "lp": -5,
+              "next": "13"
+
+
+            }
+          }
+        ]
+      },
+      "13": {
+        "image": {"type": "video","file": "13-1.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+        "text": "Another creature blocks the way.",
+        "choices": [
+          {
+            "text": "Laser:",
+            "correct": true,
+            "result": {
+              "result_image": {"type": "video","file": "13-2.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+              "text": "Your attack lands. This is your chance to get through.",
+              "lp": -5,
+              "next": "14"
+            }
+          },
+          {
+            "text": "Slip past:",
+            "correct": false,
+            "result": {
+              "result_image":{"type": "video","file": "13-3.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+              "text": "Too fast, you can’t evade it.",
+              "lp": -5,
+              "next": "13"
+            }
+          },
+          {
+            "text": "Hide:",
+            "correct": false,
+            "result": {
+              "result_image": {"type": "video","file": "13-3.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+              "text": "Still doesn’t leave.",
+              "lp": -5,
+              "next": "13"
+            }
+          }
+        ]
+      },
+      "14": {
+        "image": "LR.png",
+        "text": "The front is impassable. Left and right are open.",
+        "choices": [
+          {
+            "text": "Right:",
+            "correct": false,
+            "result": {
+              "result_image": "14-1.png",
+              "text": "You find a humanoid-use gas cylinder. Suit supply restored. But it’s a dead end—forced to return.",
+              "lp": 70,
+              "next": "14"
+            }
+          },
+          {
+            "text": "Left:",
+            "correct": true,
+            "result": {
+              "result_image": "F.png",
+              "text": "The system detects the patrol craft’s signal. It must be ahead.",
+              "lp": -5,
+              "next": "15"
+
+            }
+          }
+        ]
+      },
+      "15": {
+        "image":  {"type": "video","file": "15-1.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+        "text": "You finally break free of the labyrinth and reach the landing site.\n“Finally… I can go home.”",
+        "choices": [
+          {
+            "text": "▶Next",
+            "correct": true,
+            "result": {
+              "result_image":  {"type": "video","file": "15-2.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+              "text": "But the ground trembles.\nThe monstrous apex predator of this planet emerges—an enormous carnivorous plant.",
+              "lp": -5,
+              "next": "16"
+            }
+          }
+        ]
+      },
+      "16": {
+        "image": "16.png",
+        "text": "There’s no escape. You must fight. Aim carefully.",
+        "choices": [
+          {
+            "text": "Head:",
+            "correct": true,
+            "result": {
+              "result_image": {"type": "video","file": "16-1.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+              "text": "Burns petals, monster roars but still stands.",
+              "lp": -5,
+              "next": "17"
+            }
+          },
+          {
+            "text": "Tentacles:",
+            "correct": false,
+            "result": {
+              "result_image": "16.png",
+              "text": "Sliced but regenerate.",
+              "lp": -5,
+              "next": "16"
+            }
+          },
+          {
+            "text": "Base:",
+            "correct": false,
+            "result": {
+              "result_image": "16.png",
+              "text": "Too tough, no real damage.",
+              "lp": -5,
+              "next": "16"
+
+            }
+          }
+        ]
+      },
+      "17": {
+        "image":"16.png",
+        "text": "Aim carefully.",
+        "choices": [
+          {
+            "text": "Head:",
+            "correct": true,
+            "result": {
+              "result_image": {"type": "video","file": "16-2.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+              "text": "Reveals the pulsing core at its base.",
+              "lp": -5,
+              "next": "18"
+            }
+          },
+          {
+            "text": "Tentacles:",
+            "correct": false,
+            "result": {
+              "result_image": "16.png",
+              "text": "Sliced but regenerate.",
+              "lp": -5,
+              "next": "17"
+            }
+          },
+          {
+            "text": "Base:",
+            "correct": false,
+            "result": {
+              "result_image": "16.png",
+              "text": "Too tough, no real damage.",
+              "lp": -5,
+              "next": "17"
+
+            }
+          }
+        ]
+      },
+      "18": {
+        "image": "16.png",
+        "text": "Aim carefully.",
+        "choices": [
+          {
+            "text": "Head:",
+            "correct": false,
+            "result": {
+              "result_image": "16.png",
+              "text": "Shoot through the petals again.\nFurther damage to the head seems to have no effect.",
+              "lp": -5,
+              "next": "18"
+            }
+          },
+          {
+            "text": "Tentacles:",
+            "correct": false,
+            "result": {
+              "result_image": "16.png",
+              "text": "Sliced but regenerate.",
+              "lp": -5,
+              "next": "17"
+            }
+          },
+          {
+            "text": "Base:",
+            "correct": true,
+            "result": {
+              "result_image":{"type": "video","file": "18-1.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+              "text": "The monster screams, spewing dark fluid, collapsing in flames.",
+              "lp": 0,
+              "next": "19"
+
+            }
+          }
+        ]
+      },
+      "19": {
+        "image": {"type": "video","file": "19-1.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+        "text": "You won… You rush to your patrol ship.",
+        "choices": [
+          {
+            "text": "▶Next",
+            "correct": true,
+            "result": {
+              "result_image":  "19-2.png",
+              "text": "But horror strikes:\nIts hull is crushed, propulsion and cockpit destroyed. Escape is impossible.",
+              "lp": 0,
+              "next": "20"
+
+            }
+          }
+        ]
+      },
+      "20": {
+        "image": "19-2.png",
+        "text": "“...I can’t get home.”\nRelief turns to despair. Communication is still blocked. You are stranded.",
+        "choices": [
+          {
+            "text": "▶Next",
+            "correct": true,
+            "result": {
+              "result_image": "19-2.png",
+              "text": "Suddenly, your helmet system lights up with an unexpected signal:\n“This is HQ! Respond! We’re en route with reinforcements. Survivors, do you copy?”",
+              "lp": 0,
+              "next": "21"
+
+            }
+          }
+        ]
+      },
+      "21": {
+        "image": {"type": "video","file": "21-1.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+        "text": "A rescue shuttle breaks through the fog.",
+        "choices": [
+          {
+            "text": "▶Next",
+            "correct": true,
+            "result": {
+              "result_image": {"type": "video","file": "21-2.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+              "text": "You depart Planet 881 with the rescue team.",
+              "lp": 0,
+              "next": "99"
+            }
+          }
+        ]
+      },
+      "99": {
+        "image": {"type": "video","file": "99.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+        "text": "Your report is immediately sent to HQ.\nEmergency measures regarding this planet’s dangers are now under review.",
+        "button_label_c": "▶END",
+        "choices": [],
+        "next": "100"
+      },
+    "100": {
+        "image": "img_gameclear.png",
+        "text": "Thus ends the mission: Escape from Planet 881.",
+        "button_label_c": "▶END",
+        "choices": []
+      }
+    }
+  }
+
